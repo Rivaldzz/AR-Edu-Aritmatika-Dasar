@@ -70,9 +70,18 @@ ExportedObj/
 
 # Unity3D generated file on crash reports
 sysinfo.txt
+*.stackdump
 
 # Mono auto generated files
 mono_crash.*
+
+# Crash artifacts
+*.zip
+*.rar
+*.7z
+*.gz
+*.tar
+*.tgz
 
 # Builds
 *.apk
